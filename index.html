@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4eadb">
+<title>Untuk Nur Aliyah — Happy Birthday</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+:root{--cream:#f4eadb;--paper:#fffaf2;--brown:#624832;--brown2:#8c6b4e;--gold:#c6a16e;--ink:#493629}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(circle at 15% 10%,#fffdf8 0,transparent 30%),radial-gradient(circle at 90% 85%,#e5d0b5 0,transparent 32%),linear-gradient(135deg,#f8f1e7,#ead9c4);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:13px;border:1px solid #b9977055;pointer-events:none;z-index:10}
+#particles{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.particle{position:absolute;bottom:-35px;color:#a7835e88;animation:floatUp linear forwards}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(45deg);opacity:0}}
+main{position:relative;z-index:1;width:min(100% - 34px,850px);margin:auto;padding:42px 0 60px;text-align:center}
+.kicker{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#9c8065;display:flex;justify-content:center;align-items:center;gap:12px}
+.kicker:before,.kicker:after{content:"";height:1px;width:32px;background:var(--gold)}
+h1{font:500 clamp(48px,9vw,88px)/.92 'Cormorant Garamond',serif;margin:22px 0 12px;color:#493629;letter-spacing:-.03em}
+h1 em{color:#a47b54;font-weight:400}
+.intro{font:italic 20px 'Cormorant Garamond',serif;color:#92765d;margin:0 0 20px}
+.date{display:inline-block;border:1px solid #cbb395;border-radius:30px;padding:8px 15px;color:#8b6d50;font-size:9px;letter-spacing:.18em;text-transform:uppercase;background:#fff8ed99}
+.scene{height:300px;display:grid;place-items:center;position:relative}
+.halo{position:absolute;width:280px;height:210px;background:#fff7e8;filter:blur(48px);opacity:.75;border-radius:50%}
+.envelope{width:min(340px,84vw);height:215px;position:relative;cursor:pointer;filter:drop-shadow(0 20px 22px #67482b2b);transition:transform .35s}
+.envelope:hover{transform:translateY(-5px)}
+.env-body{position:absolute;inset:25px 0 0;background:linear-gradient(145deg,#dfc29f,#bd9870);border-radius:5px 5px 12px 12px;z-index:1}
+.env-left,.env-right{position:absolute;top:25px;width:50%;height:190px;z-index:3}
+.env-left{left:0;background:linear-gradient(35deg,transparent 49.5%,#c7a47d 50%)}
+.env-right{right:0;background:linear-gradient(-35deg,transparent 49.5%,#e8d2b4 50%)}
+.env-flap{position:absolute;top:25px;left:0;width:100%;height:125px;background:#ead5b8;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:4}
+.peek{position:absolute;top:35px;left:7%;width:86%;height:160px;background:#fffaf2;border:1px solid #eadbc8;display:grid;place-items:center;color:#98795c;font:italic 20px 'Cormorant Garamond',serif;transition:transform .8s;z-index:2}
+.seal{position:absolute;top:108px;left:50%;transform:translateX(-50%);width:49px;height:49px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#aa8965,#704b32);border:2px solid #d0ae81;color:#fff4e7;font-size:23px;z-index:5;transition:opacity .3s}
+.envelope.open .env-flap{transform:rotateX(180deg);z-index:1}
+.envelope.open .peek{transform:translateY(-110px)}
+.envelope.open .seal{opacity:0}
+.hint{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#967b61;margin-top:-6px}
+.letter{display:none;position:relative;text-align:left;max-width:690px;margin:0 auto;background:var(--paper);padding:clamp(27px,6vw,58px);border:1px solid #e4d1b9;box-shadow:0 24px 65px #67482b1c;animation:appear .8s ease both}
+.letter:before{content:"";position:absolute;inset:10px;border:1px solid #ddc7a9;pointer-events:none}
+.letter.show{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.letter-head{display:flex;justify-content:space-between;align-items:center;color:#a58a6d;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+.letter-head span:last-child{font:25px 'Cormorant Garamond',serif;color:#b18a61}
+.letter h2{font:500 clamp(35px,6vw,49px)/1 'Cormorant Garamond',serif;color:#79583e;margin:27px 0 22px}
+.letter p{font:18px/1.85 'Cormorant Garamond',serif;color:#604a38;margin:0 0 15px}
+.rule{display:flex;align-items:center;gap:12px;margin:25px 0;color:#bd9b72}
+.rule:before,.rule:after{content:"";height:1px;background:#e5d4be;flex:1}
+.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{border:1px solid #79583f;border-radius:30px;padding:12px 19px;background:#79583f;color:#fff9f0;font:11px 'DM Sans',sans-serif;letter-spacing:.05em;cursor:pointer;transition:.2s}
+.btn:hover{background:#513a29;transform:translateY(-2px)}
+.btn.outline{background:transparent;color:#79583f}
+.btn.outline:hover{background:#efe2d1}
+footer{margin-top:38px;color:#9d846c;font-size:9px;letter-spacing:.25em}
+.music{position:fixed;right:24px;bottom:22px;width:49px;height:49px;border:1px solid #c8ae91;border-radius:50%;background:#fffaf2;color:#79583f;font-size:18px;cursor:pointer;z-index:8;box-shadow:0 6px 20px #62452b22}
+.music.on{animation:pulse 1.5s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px #a8845f20}}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,18px);opacity:0;background:#654832;color:#fff8ed;padding:12px 18px;border-radius:30px;font-size:12px;transition:.3s;z-index:9;white-space:nowrap;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:520px){main{padding-top:36px}.scene{height:270px}.letter p{font-size:17px}.music{right:20px;bottom:18px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="particles" aria-hidden="true"></div>
+<main>
+  <div class="kicker">A little birthday surprise</div>
+  <h1>Happy Birthday,<br><em>Nur Aliyah</em></h1>
+  <p class="intro">Hari istimewa untuk seseorang yang juga istimewa.</p>
+  <div class="date">✦ &nbsp; A letter made just for you &nbsp; ✦</div>
+
+  <section class="scene">
+    <div class="halo"></div>
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Buka amplop">
+      <div class="peek">A little note from my heart ♡</div>
+      <div class="env-body"></div><div class="env-left"></div><div class="env-right"></div>
+      <div class="env-flap"></div><div class="seal">♡</div>
+    </div>
+  </section>
+  <div class="hint" id="hint">Sentuh amplop untuk membuka surat</div>
+
+  <article class="letter" id="letter">
+    <div class="letter-head"><span>A special letter · just for you</span><span>♡</span></div>
+    <h2>Untuk Adek,</h2>
+
+    <p>Selamat ulang tahun adekku cayang"<br>
+    semoga allah selalu melindungi adekk ku,semoga di angkat penyakit nya<br>
+    di mudahkan segala urusan nya di sehatkan selalu di tambahkan rezeki nya<br>
+    di angkat derajat nya di kabulkan segala doa nya adekku cayang.</p>
+
+    <p>adek terimakasi banyak yahh adek kuuu sayang adek selalu ada untuk<br>
+    abang sayang ku adek selalu ada untuk abang adek kuu sayang .<br>
+    adek selalu perhatian sama abang sayang kuu pokok nya<br>
+    terima kasih banyak yahh sayang kuu</p>
+
+    <p>pokok nya abang selalu doakan adek biar adek bisa tetap istikomah adek kuu<br>
+    semoga adek bisa khatam yah adek kuu adek bisa kasi bangga mama bapak<br>
+    abang dan semua keluarga nya adek sayang kuuu<br>
+    pokok nya adek tetap semagat terus yah sayang kuuu abang yakin adek<br>
+    pasti bisa sayang kuuu.</p>
+
+    <p>adekk abang janji sama adekkuuu adek aja yang abang sayang adekk kuu<br>
+    ingat kan janji nya abang kan sayang kuu ingat tujuan kita kan<br>
+    sayang kuuu pokok nya di hati nya abang tetap adek aja adekk kuu sayang<br>
+    pokok nya adek aja sayang kuuuuu adek juga begitu yah sayang kuuuu.</p>
+
+    <p>adekk ingat terus juga pesan nya abang ya adek kuuu,makan nya adek kuuu<br>
+    pakaian ya adekk kuuu harus sopan adek kuu jaga aurat nya adek yang paling<br>
+    penting adek kuuu,bagaimana di pondok pokok nya<br>
+    ingat yah adek kuuu kalau ada laki2 adekk kuu, kalau jalan hati2 yaa adek ku<br>
+    jangan balap2 yah adek kuu ke mana pun adekk ku pergi adekk kuuu,<br>
+    pokok nya abang percaya sama adek ya sayang kuuu.</p>
+
+    <p>abang juga minta maaf yah adek kuuu sayang abang kadang buat adek marah sayang kuu<br>
+    abng minta maaf yah sayang kuuu pokok nya abng minta maaf kesalahan yang abang buat<br>
+    adekk kuuu sayang.</p>
+
+    <p>adek janji yah sama abang yah sayang kuuu jangan tinggal kan abang yah sayang kuu<br>
+    kalau mda ada adekk kuu mungkin rusak sdah abang sayang kuuu, pokok nya sama abang<br>
+    aja yahh adekk kuuu sayang</p>
+
+    <p>terimakasih yah sayang atas semua yang adek berikan sama abang sayang kuuuu💖</p>
+
+    <p>Abang sayang sekali sama adek sayang kuuuuu pokok nya sayang sekali adek kuu💖</p>
+
+    <p>Ababang selalu ada untuk adek dan mencintai adekk sepenuh hati.</p>
+
+    <div class="rule">✧</div>
+    <div class="actions">
+      <button class="btn" id="surprise">Buka kejutan kecil ✨</button>
+      <button class="btn outline" id="close">Tutup surat</button>
+    </div>
+  </article>
+  <footer>MADE WITH CARE · FOR NUR ALIYAH</footer>
+</main>
+
+<button class="music" id="music" aria-label="Putar musik piano" title="Musik piano">♫</button>
+<div class="toast" id="toast">Semoga hari ini penuh senyum untukmu, Aliyah ♡</div>
+
+<script>
+const envelope=document.getElementById('envelope');
+const letter=document.getElementById('letter');
+const hint=document.getElementById('hint');
+
+function openLetter(){
+  envelope.classList.add('open');
+  hint.textContent='Surat kecil khusus untukmu';
+  setTimeout(()=>{
+    letter.classList.add('show');
+    letter.scrollIntoView({behavior:'smooth',block:'start'});
+  },450);
+}
+envelope.addEventListener('click',openLetter);
+envelope.addEventListener('keydown',e=>{
+  if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}
+});
+
+document.getElementById('close').addEventListener('click',()=>{
+  letter.classList.remove('show');
+  envelope.classList.remove('open');
+  hint.textContent='Sentuh amplop untuk membuka surat';
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+
+function toast(message){
+  const el=document.getElementById('toast');
+  el.textContent=message;
+  el.classList.add('show');
+  setTimeout(()=>el.classList.remove('show'),3200);
+}
+
+function particle(){
+  const el=document.createElement('span');
+  el.className='particle';
+  el.textContent=Math.random()>.35?'♡':'✦';
+  el.style.left=Math.random()*100+'vw';
+  el.style.fontSize=(12+Math.random()*18)+'px';
+  el.style.animationDuration=(8+Math.random()*9)+'s';
+  document.getElementById('particles').appendChild(el);
+  setTimeout(()=>el.remove(),18000);
+}
+setInterval(particle,1100);
+
+document.getElementById('surprise').addEventListener('click',()=>{
+  toast('Semoga semua doa baikmu menemukan jalannya. Bahagia selalu, Aliyah! ♡');
+  for(let i=0;i<24;i++)setTimeout(particle,i*70);
+});
+
+/* Piano instrumental original menggunakan Web Audio API.
+   Musik dimulai setelah tombol piano ditekan. */
+let audio=null, musicTimer=null, playing=false, step=0;
+const melody=[
+  523.25,587.33,659.25,587.33,
+  523.25,440.00,493.88,523.25,
+  587.33,659.25,783.99,659.25,
+  587.33,523.25,440.00,392.00
+];
+const chords=[
+  [261.63,329.63,392.00],
+  [220.00,261.63,329.63],
+  [174.61,220.00,261.63],
+  [196.00,246.94,293.66]
+];
+
+function pianoNote(freq,start,duration,volume){
+  const fundamental=audio.createOscillator();
+  const overtone=audio.createOscillator();
+  const gain=audio.createGain();
+  const tone=audio.createGain();
+
+  fundamental.type='triangle';
+  fundamental.frequency.setValueAtTime(freq,start);
+  overtone.type='sine';
+  overtone.frequency.setValueAtTime(freq*2,start);
+  tone.gain.value=.16;
+
+  gain.gain.setValueAtTime(.0001,start);
+  gain.gain.exponentialRampToValueAtTime(volume,start+.025);
+  gain.gain.exponentialRampToValueAtTime(.0001,start+duration);
+
+  fundamental.connect(gain);
+  overtone.connect(tone);
+  tone.connect(gain);
+  gain.connect(audio.destination);
+
+  fundamental.start(start);
+  overtone.start(start);
+  fundamental.stop(start+duration+.03);
+  overtone.stop(start+duration+.03);
+}
+
+function playPianoStep(){
+  const now=audio.currentTime;
+  const i=step%melody.length;
+
+  pianoNote(melody[i],now,1.05,.045);
+
+  if(i%4===0){
+    const chord=chords[Math.floor(i/4)];
+    chord.forEach((freq,index)=>{
+      pianoNote(freq,now+index*.035,1.65,.012);
+    });
+  }
+  step++;
+}
+
+document.getElementById('music').addEventListener('click',async()=>{
+  if(!audio){
+    const AudioContextClass=window.AudioContext||window.webkitAudioContext;
+    if(!AudioContextClass){toast('Browser ini belum mendukung audio.');return;}
+    audio=new AudioContextClass();
+  }
+
+  if(playing){
+    clearInterval(musicTimer);
+    playing=false;
+    document.getElementById('music').classList.remove('on');
+    document.getElementById('music').textContent='♫';
+    return;
+  }
+
+  await audio.resume();
+  playing=true;
+  document.getElementById('music').classList.add('on');
+  document.getElementById('music').textContent='Ⅱ';
+  playPianoStep();
+  musicTimer=setInterval(playPianoStep,760);
+});
+</script>
+</body>
+</html>
